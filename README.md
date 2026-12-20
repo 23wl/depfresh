@@ -1,6 +1,6 @@
 # depfresh
 
-List project dependencies and their declared versions. Optionally shows outdated ones.
+List project dependencies and their declared versions.
 
 ## Install
 
