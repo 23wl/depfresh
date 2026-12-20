@@ -1,0 +1,13 @@
+{
+  "name": "depfresh",
+  "version": "1.0.0",
+  "description": "List project dependencies and their declared versions in plain English.",
+  "type": "module",
+  "bin": { "depfresh": "./bin/depfresh.js" },
+  "main": "./src/index.js",
+  "scripts": { "test": "node --test" },
+  "keywords": ["dependencies","npm","cli"],
+  "author": "23wl",
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
